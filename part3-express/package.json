@@ -1,0 +1,17 @@
+{
+  "name": "part3-express-todo",
+  "version": "1.0.0",
+  "description": "PART 3 미니 프로젝트: Todo API (Express.js)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
