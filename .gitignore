@@ -29,3 +29,5 @@ Thumbs.db
 # 빌드 결과물
 dist/
 build/
+
+part2-javascript/memos.json
